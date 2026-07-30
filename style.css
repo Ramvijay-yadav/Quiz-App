@@ -1,0 +1,102 @@
+ * {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e1b4b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 90%;
+    max-width: 550px;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.app h1 {
+    font-size: 28px;
+    color: #a78bfa;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+}
+
+.quiz {
+    padding: 30px 0 10px;
+}
+
+.quiz h2 {
+    font-size: 20px;
+    color: #f8fafc;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: rgba(255, 255, 255, 0.08);
+    color: #cbd5e1;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 14px 20px;
+    margin: 12px 0;
+    text-align: left;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-size: 16px;
+}
+
+.btn:hover:not([disabled]) {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    transform: translateY(-2px);
+    border-color: #a78bfa;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+#next-btn {
+    background: #6366f1;
+    color: #fff;
+    font-weight: 600;
+    width: 100%;
+    border: 0;
+    padding: 14px;
+    margin-top: 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+#next-btn:hover {
+    background: #4f46e5;
+}
+
+.correct {
+    background: rgba(34, 197, 94, 0.2);
+    border-color: #22c55e;
+    color: #4ade80;
+}
+
+.incorrect {
+    background: rgba(239, 68, 68, 0.2);
+    border-color: #ef4444;
+    color: #f87171;
+}
